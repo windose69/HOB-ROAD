@@ -1,0 +1,39 @@
+================================================================
+POLYMATH ATLAS — 100% OFFLINE IPHONE APP INSTALLATION GUIDE
+================================================================
+
+What is inside this folder:
+  - index.html             (Complete offline app — all 9 disciplines)
+  - manifest.json          (iPhone standalone app configuration)
+  - sw.js                  (Offline Service Worker — runs in Airplane Mode)
+  - apple-touch-icon.png   (180x180 custom compass iPhone Home Screen icon)
+  - icon-192.png           (192x192 app icon)
+  - icon-512.png           (512x512 app icon)
+
+----------------------------------------------------------------
+FASTEST WAY TO INSTALL ON IPHONE (~60 SECONDS, 100% FREE)
+----------------------------------------------------------------
+iOS requires a one-time HTTPS link so Safari can cache the app permanently
+onto your iPhone and enable "Add to Home Screen" offline mode.
+
+METHOD A — Netlify Drop (No account setup needed for quick deploy, or free account to keep permanently):
+  1. Unzip this folder on your PC/Mac (or iPhone Files).
+  2. Go to https://app.netlify.com/drop
+  3. Drag and drop the ENTIRE unzipped folder into the drop box.
+     (Create a free Netlify account so the link stays live permanently.)
+  4. Open the https://...netlify.app link in SAFARI on your iPhone.
+  5. Wait 3 seconds for the map to load, then tap the Share button (square with arrow up).
+  6. Tap "Add to Home Screen" -> make sure "Open as Web App" is ON -> tap "Add".
+  7. Open Polymath Atlas from your Home Screen icon. Turn on Airplane Mode to test!
+
+METHOD B — GitHub Pages (100% Free Forever):
+  1. Create a free repository on GitHub (e.g., "polymath-atlas").
+  2. Upload all 6 files directly into the root of that repository.
+  3. Go to Settings -> Pages -> Deploy from branch: main / (root) -> Save.
+  4. Open https://YOUR-USERNAME.github.io/polymath-atlas/ in SAFARI on your iPhone.
+  5. Tap Share -> "Add to Home Screen" -> "Add".
+  6. Launch from your Home Screen icon — it now runs 100% OFFLINE!
+
+NOTE ON BACKUPS:
+  Inside the app, tap the "Backup" tab anytime to export a tiny .json file
+  of all your checkboxes and study notes straight to your iPhone Files app.
